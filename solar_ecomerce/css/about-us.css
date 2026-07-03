@@ -41,7 +41,7 @@
 
 .about-highlight .about-text { margin-bottom: 0; }
 
-/* ── Estatísticas ─────────────────────── */
+/* Estatísticas */
 .about-stats {
   display:               grid;
   grid-template-columns: repeat(3, 1fr);
@@ -80,7 +80,7 @@
   margin-top:     var(--space-1);
 }
 
-/* ── Ação ─────────────────────────────── */
+
 .about-actions {
   text-align: center;
 }

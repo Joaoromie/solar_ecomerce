@@ -1,9 +1,4 @@
-/* ═══════════════════════════════════════════════════════════
-   SOLAR — Cadastro (register.html)
-   Depende de: global.css
-═══════════════════════════════════════════════════════════ */
 
-/* cabeçalho enxuto — apenas logo + carrinho */
 .navbar--minimal .navbar-buy { margin-left: auto; }
 
 .register {

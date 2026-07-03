@@ -7,7 +7,6 @@
   <title>Solar — E-commerce de Jogos &amp; Tecnologia</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <!-- As fontes já estão no global.css via @import, mas manter aqui acelera o carregamento -->
   <link
     href="https://fonts.googleapis.com/css2?family=IBM+Plex+Serif:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400;1,600&family=Lato:ital,wght@0,300;0,400;0,700;0,900;1,400&display=swap"
     rel="stylesheet">
@@ -16,14 +15,7 @@
 </head>
 
 <body class="bg-primary">
-
-  <!-- ═══════════════════════════
-       CABEÇALHO / NAVEGAÇÃO
-       Classes globais: .site-header, .site-logo, .nav-link, .search-bar, .btn, .btn-primary
-  ════════════════════════════ -->
   <header class="site-header navbar">
-
-    <!-- Logo / marca -->
     <a href="./index.html" class="site-logo navbar-brand" aria-label="Solar — Página inicial">
       <svg class="navbar-brand-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
         <circle cx="12" cy="12" r="5" fill="#fff"/>
@@ -36,18 +28,13 @@
       </svg>
       <span class="navbar-logo">Solar</span>
     </a>
-
-    <!-- Navegação principal -->
     <ul class="navbar-nav" role="list">
       <li><a class="nav-link active navbar-home" href="./index.html">Home</a></li>
       <li><a class="nav-link navbar-about"       href="./about-us.html">Sobre</a></li>
       <li><a class="nav-link navbar-contact"     href="./contact.html">Contato</a></li>
     </ul>
-
-    <!-- Ações do cabeçalho -->
     <div class="navbar-actions flex-center flex-gap-4">
 
-      <!-- Carrinho -->
       <a class="navbar-buy" href="./orders.html" aria-label="Carrinho de compras">
         <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
           <path d="M3 4h2l2.4 12.3a1.5 1.5 0 0 0 1.5 1.2h8.2a1.5 1.5 0 0 0 1.5-1.2L21 8H6"
@@ -57,7 +44,6 @@
         </svg>
       </a>
 
-      <!-- Busca -->
       <form class="navbar-search-wrapper flex-center flex-gap-2" action="./search.html" role="search">
         <input
           class="search-bar navbar-search"
@@ -73,20 +59,14 @@
         </button>
       </form>
 
-      <!-- Login -->
+
       <a class="btn navbar-login" href="./register.html">Entrar</a>
 
     </div>
   </header>
 
 
-  <!-- ═══════════════════════════
-       SEÇÃO: PROMOS DO DIA
-       Classes globais: .section-title, .product-grid,
-                        .card-product, .card-product__image,
-                        .card-product__info, .card-product__name,
-                        .card-product__price
-  ════════════════════════════ -->
+
   <section class="promos bg-secondary">
     <div class="container">
 
@@ -97,7 +77,7 @@
         <article class="card-product cards-item">
           <div class="card-product__image cards-img-wrapper">
             <div class="card-product__grid-overlay"></div>
-            <img class="cards-img" src="" alt="Nome do produto">
+            <img class="cards-img" src="./assets/22.jpg" alt="Nome do produto">
           </div>
           <div class="card-product__info">
             <p class="card-product__name cards-name">Nome do Produto</p>
@@ -108,7 +88,7 @@
         <article class="card-product cards-item">
           <div class="card-product__image cards-img-wrapper">
             <div class="card-product__grid-overlay"></div>
-            <img class="cards-img" src="" alt="Nome do produto">
+            <img class="cards-img" src="./assets/47.jpg" alt="Nome do produto">
           </div>
           <div class="card-product__info">
             <p class="card-product__name cards-name">Nome do Produto</p>
@@ -119,7 +99,7 @@
         <article class="card-product cards-item">
           <div class="card-product__image cards-img-wrapper">
             <div class="card-product__grid-overlay"></div>
-            <img class="cards-img" src="" alt="Nome do produto">
+            <img class="cards-img" src="./assets/47.jpg" alt="Nome do produto">
           </div>
           <div class="card-product__info">
             <p class="card-product__name cards-name">Nome do Produto</p>
@@ -130,7 +110,7 @@
         <article class="card-product cards-item">
           <div class="card-product__image cards-img-wrapper">
             <div class="card-product__grid-overlay"></div>
-            <img class="cards-img" src="" alt="Nome do produto">
+            <img class="cards-img" src="./assets/6345.jpg" alt="Nome do produto">
           </div>
           <div class="card-product__info">
             <p class="card-product__name cards-name">Nome do Produto</p>
@@ -141,7 +121,7 @@
         <article class="card-product cards-item">
           <div class="card-product__image cards-img-wrapper">
             <div class="card-product__grid-overlay"></div>
-            <img class="cards-img" src="" alt="Nome do produto">
+            <img class="cards-img" src="./assets/67.jpg" alt="Nome do produto">
           </div>
           <div class="card-product__info">
             <p class="card-product__name cards-name">Nome do Produto</p>
@@ -152,7 +132,7 @@
         <article class="card-product cards-item">
           <div class="card-product__image cards-img-wrapper">
             <div class="card-product__grid-overlay"></div>
-            <img class="cards-img" src="" alt="Nome do produto">
+            <img class="cards-img" src="./assets/6b4fefdc207fc20093f7a3965289ae80.jpg" alt="Nome do produto">
           </div>
           <div class="card-product__info">
             <p class="card-product__name cards-name">Nome do Produto</p>
@@ -160,15 +140,14 @@
           </div>
         </article>
 
-      </div><!-- /promos-cards -->
-    </div><!-- /container -->
+      </div>
+    </div>
   </section>
 
 
-  <!-- ═══════════════════════════
+  <!--
        SEÇÃO: SÓ PARA VOCÊ
-       Classes globais: .section-title--amber, .product-grid, .card-product, .badge, .badge-amber
-  ════════════════════════════ -->
+ -->
   <section class="recommendations bg-primary">
     <div class="container">
 
@@ -180,7 +159,7 @@
           <div class="card-product__image recommendations-img-wrapper">
             <div class="card-product__grid-overlay"></div>
             <span class="badge badge-amber recommendations-badge">Recomendado</span>
-            <img class="recommendations-img" src="" alt="Nome do produto">
+            <img class="recommendations-img" src="./assets/7.jpg" alt="Nome do produto">
           </div>
           <div class="card-product__info">
             <p class="card-product__name recommendations-name">Nome do Produto</p>
@@ -192,7 +171,7 @@
           <div class="card-product__image recommendations-img-wrapper">
             <div class="card-product__grid-overlay"></div>
             <span class="badge badge-amber recommendations-badge">Recomendado</span>
-            <img class="recommendations-img" src="" alt="Nome do produto">
+            <img class="recommendations-img" src="./assets/images.jpg" alt="Nome do produto">
           </div>
           <div class="card-product__info">
             <p class="card-product__name recommendations-name">Nome do Produto</p>
@@ -204,7 +183,7 @@
           <div class="card-product__image recommendations-img-wrapper">
             <div class="card-product__grid-overlay"></div>
             <span class="badge badge-amber recommendations-badge">Recomendado</span>
-            <img class="recommendations-img" src="" alt="Nome do produto">
+            <img class="recommendations-img" src="./assets/47.jpg" alt="Nome do produto">
           </div>
           <div class="card-product__info">
             <p class="card-product__name recommendations-name">Nome do Produto</p>
@@ -212,15 +191,10 @@
           </div>
         </article>
 
-      </div><!-- /recommendations-cards -->
-    </div><!-- /container -->
+      </div>
+    </div>
   </section>
 
-
-  <!-- ═══════════════════════════
-       PAGINAÇÃO
-       Classes globais: .pagination, .pagination-number, .btn, .btn-ghost, .btn-primary
-  ════════════════════════════ -->
   <section class="pagination-section bg-secondary">
     <div class="container">
 
@@ -243,10 +217,7 @@
   </section>
 
 
-  <!-- ═══════════════════════════
-       RODAPÉ
-       Classes globais: .bg-deep, .text-muted, .divider, .text-accent
-  ════════════════════════════ -->
+
   <footer class="site-footer bg-deep">
     <div class="container">
 

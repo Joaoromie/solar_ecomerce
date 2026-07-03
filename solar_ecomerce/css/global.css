@@ -1,18 +1,14 @@
 /* ═══════════════════════════════════════════════════════════
    SOLAR — Global Design System
-   E-commerce de Jogos & Tecnologia
-   Fontes: Lato (corpo/UI) · IBM Plex Serif (títulos/marca)
 ═══════════════════════════════════════════════════════════ */
 
 @import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Serif:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400;1,600&family=Lato:ital,wght@0,300;0,400;0,700;0,900;1,400&display=swap');
 
-/* ═══════════════════════════════════════
-   TOKENS — VARIÁVEIS CSS
-═══════════════════════════════════════ */
+
 
 :root {
 
-  /* ── TIPOGRAFIA ─────────────────────── */
+
   --font-display: 'IBM Plex Serif', Georgia, serif;
   --font-body:    'Lato', system-ui, -apple-system, sans-serif;
 
@@ -148,9 +144,6 @@
   --z-tooltip:  500;
 }
 
-/* ═══════════════════════════════════════
-   RESET & BASE
-═══════════════════════════════════════ */
 
 *,
 *::before,
@@ -179,7 +172,6 @@ body {
   text-wrap:                pretty;
 }
 
-/* Títulos — IBM Plex Serif */
 h1, h2, h3, h4, h5, h6 {
   font-family:  var(--font-display);
   color:        var(--text-primary);
@@ -221,11 +213,8 @@ img, svg {
 
 ul, ol { list-style: none; }
 
-/* ═══════════════════════════════════════
-   COMPONENTES BASE
-═══════════════════════════════════════ */
 
-/* ── BOTÕES ─────────────────────────── */
+
 .btn {
   display:         inline-flex;
   align-items:     center;
@@ -294,7 +283,7 @@ ul, ol { list-style: none; }
   transform:  translateY(-1px);
 }
 
-/* ── CARDS ───────────────────────────── */
+
 .card {
   background:    var(--bg-card);
   border:        1px solid var(--border-subtle);
@@ -377,7 +366,7 @@ ul, ol { list-style: none; }
   color: var(--solar-amber);
 }
 
-/* ── BADGES ──────────────────────────── */
+
 .badge {
   display:         inline-flex;
   align-items:     center;
@@ -408,7 +397,7 @@ ul, ol { list-style: none; }
   color:      white;
 }
 
-/* ── SEÇÃO / TÍTULO ──────────────────── */
+
 .section-title {
   font-family:   var(--font-display);
   font-size:     var(--text-xl);
@@ -424,7 +413,6 @@ ul, ol { list-style: none; }
   border-color: var(--solar-amber);
 }
 
-/* ── CABEÇALHO ───────────────────────── */
 .site-header {
   position:        sticky;
   top:             0;
@@ -485,7 +473,7 @@ ul, ol { list-style: none; }
 .search-bar::placeholder { color: rgba(255, 255, 255, 0.6); }
 .search-bar:focus        { background: rgba(255, 255, 255, 0.3); }
 
-/* ── FORMULÁRIOS ─────────────────────── */
+
 .form-group {
   display:        flex;
   flex-direction: column;
@@ -530,7 +518,7 @@ ul, ol { list-style: none; }
   padding:      var(--space-3) var(--space-4);
 }
 
-/* ── GRADE DE PRODUTOS ───────────────── */
+
 .product-grid {
   display:               grid;
   grid-template-columns: var(--grid-cols-3);
@@ -540,7 +528,7 @@ ul, ol { list-style: none; }
 @media (min-width: 640px)  { .product-grid { grid-template-columns: var(--grid-cols-3); } }
 @media (min-width: 1024px) { .product-grid { grid-template-columns: var(--grid-cols-4); } }
 
-/* ── PAGINAÇÃO ───────────────────────── */
+
 .pagination {
   display:         flex;
   justify-content: center;
@@ -567,7 +555,7 @@ ul, ol { list-style: none; }
   font-weight: var(--weight-bold);
 }
 
-/* ── DIVIDER ─────────────────────────── */
+
 .divider {
   border: none;
   height: 1px;
@@ -575,7 +563,7 @@ ul, ol { list-style: none; }
   margin: var(--space-6) 0;
 }
 
-/* ── CONTAINER ───────────────────────── */
+
 .container {
   max-width: var(--max-content);
   margin:    0 auto;
@@ -694,9 +682,7 @@ ul, ol { list-style: none; }
   transform:  translateY(-1px);
 }
 
-/* ═══════════════════════════════════════
-   RODAPÉ (componente global)
-═══════════════════════════════════════ */
+
 .site-footer {
   padding: var(--space-8) 0 var(--space-10);
   margin-top: var(--space-16);
@@ -726,11 +712,6 @@ ul, ol { list-style: none; }
   margin:    0;
 }
 
-/* ═══════════════════════════════════════
-   PLACEHOLDER DE IMAGEM DE PRODUTO
-   Mostra um ícone de controle quando não há
-   imagem real (img vazio / sem src).
-═══════════════════════════════════════ */
 .card-product__image::after,
 .product-thumb::after {
   content:  "";
@@ -744,7 +725,6 @@ ul, ol { list-style: none; }
   pointer-events: none;
 }
 
-/* esconde <img> sem fonte para não exibir ícone de "imagem quebrada" */
 .card-product__image img:not([src]),
 .card-product__image img[src=""],
 .product-thumb img:not([src]),

@@ -15,7 +15,7 @@
   margin-bottom: var(--space-8);
 }
 
-/* ── Cartões de contato ───────────────── */
+
 .contact-grid {
   display:               grid;
   grid-template-columns: repeat(2, 1fr);
@@ -78,7 +78,7 @@
 .contact-card__value a { color: var(--text-secondary); }
 .contact-card__value a:hover { color: var(--solar-orange); }
 
-/* ── Formulário ───────────────────────── */
+
 .contact-form {
   background:    var(--bg-card);
   border:        1px solid var(--border-subtle);
